@@ -1,0 +1,117 @@
+{
+ "model": "../llm-merge-loop/models/base",
+ "dtype": "float32",
+ "loops": 1,
+ "rows": [
+  {
+   "tokens": [
+    134,
+    183,
+    168,
+    168
+   ],
+   "cached": 653,
+   "cache_slots": 24,
+   "chain_vs_concat": {
+    "max_abs_logit_diff": 4.9114227294921875e-05,
+    "mean_kl": 1.0498457084938292e-11,
+    "top1_agree": 1.0,
+    "last_position_top1_agree": true
+   },
+   "chain_vs_alone": {
+    "max_abs_logit_diff": 20.55419921875,
+    "mean_kl": 1.3099130906392586,
+    "top1_agree": 0.6726190447807312,
+    "last_position_top1_agree": true
+   }
+  },
+  {
+   "tokens": [
+    130,
+    179,
+    164,
+    164
+   ],
+   "cached": 637,
+   "cache_slots": 24,
+   "chain_vs_concat": {
+    "max_abs_logit_diff": 6.67572021484375e-05,
+    "mean_kl": 7.929626892405687e-12,
+    "top1_agree": 0.9999999403953552,
+    "last_position_top1_agree": true
+   },
+   "chain_vs_alone": {
+    "max_abs_logit_diff": 20.486467361450195,
+    "mean_kl": 1.2395032871332285,
+    "top1_agree": 0.6829267740249634,
+    "last_position_top1_agree": true
+   }
+  },
+  {
+   "tokens": [
+    118,
+    167,
+    152,
+    152
+   ],
+   "cached": 589,
+   "cache_slots": 24,
+   "chain_vs_concat": {
+    "max_abs_logit_diff": 4.1961669921875e-05,
+    "mean_kl": 9.601570875277767e-12,
+    "top1_agree": 1.0,
+    "last_position_top1_agree": true
+   },
+   "chain_vs_alone": {
+    "max_abs_logit_diff": 19.992053985595703,
+    "mean_kl": 1.2409971358987366,
+    "top1_agree": 0.6907894611358643,
+    "last_position_top1_agree": true
+   }
+  },
+  {
+   "tokens": [
+    113,
+    162,
+    147,
+    147
+   ],
+   "cached": 569,
+   "cache_slots": 24,
+   "chain_vs_concat": {
+    "max_abs_logit_diff": 5.1975250244140625e-05,
+    "mean_kl": 8.227102538444991e-12,
+    "top1_agree": 1.0,
+    "last_position_top1_agree": true
+   },
+   "chain_vs_alone": {
+    "max_abs_logit_diff": 20.07082748413086,
+    "mean_kl": 1.2641643498654125,
+    "top1_agree": 0.680272102355957,
+    "last_position_top1_agree": true
+   }
+  },
+  {
+   "tokens": [
+    130,
+    179,
+    164,
+    164
+   ],
+   "cached": 637,
+   "cache_slots": 24,
+   "chain_vs_concat": {
+    "max_abs_logit_diff": 5.340576171875e-05,
+    "mean_kl": 7.550552872041707e-12,
+    "top1_agree": 0.9999999403953552,
+    "last_position_top1_agree": true
+   },
+   "chain_vs_alone": {
+    "max_abs_logit_diff": 20.088768005371094,
+    "mean_kl": 1.2423780421693056,
+    "top1_agree": 0.6890243887901306,
+    "last_position_top1_agree": true
+   }
+  }
+ ]
+}

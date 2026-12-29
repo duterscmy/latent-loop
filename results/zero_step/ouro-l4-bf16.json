@@ -1,0 +1,117 @@
+{
+ "model": "../llm-merge-loop/models/base",
+ "dtype": "bfloat16",
+ "loops": 4,
+ "rows": [
+  {
+   "tokens": [
+    134,
+    183,
+    168,
+    168
+   ],
+   "cached": 653,
+   "cache_slots": 96,
+   "chain_vs_concat": {
+    "max_abs_logit_diff": 9.0,
+    "mean_kl": 0.0012001896536148306,
+    "top1_agree": 0.9821428656578064,
+    "last_position_top1_agree": true
+   },
+   "chain_vs_alone": {
+    "max_abs_logit_diff": 19.751953125,
+    "mean_kl": 1.44531545990666,
+    "top1_agree": 0.636904776096344,
+    "last_position_top1_agree": true
+   }
+  },
+  {
+   "tokens": [
+    130,
+    179,
+    164,
+    164
+   ],
+   "cached": 637,
+   "cache_slots": 96,
+   "chain_vs_concat": {
+    "max_abs_logit_diff": 5.625,
+    "mean_kl": 0.0005604516826058666,
+    "top1_agree": 0.9999999403953552,
+    "last_position_top1_agree": true
+   },
+   "chain_vs_alone": {
+    "max_abs_logit_diff": 19.751953125,
+    "mean_kl": 1.347395510297209,
+    "top1_agree": 0.6219512224197388,
+    "last_position_top1_agree": true
+   }
+  },
+  {
+   "tokens": [
+    118,
+    167,
+    152,
+    152
+   ],
+   "cached": 589,
+   "cache_slots": 96,
+   "chain_vs_concat": {
+    "max_abs_logit_diff": 7.734375,
+    "mean_kl": 0.0005754729249581902,
+    "top1_agree": 0.9934210777282715,
+    "last_position_top1_agree": true
+   },
+   "chain_vs_alone": {
+    "max_abs_logit_diff": 20.859375,
+    "mean_kl": 1.5890448624655396,
+    "top1_agree": 0.6315789222717285,
+    "last_position_top1_agree": true
+   }
+  },
+  {
+   "tokens": [
+    113,
+    162,
+    147,
+    147
+   ],
+   "cached": 569,
+   "cache_slots": 96,
+   "chain_vs_concat": {
+    "max_abs_logit_diff": 1.9375,
+    "mean_kl": 0.000523686301118501,
+    "top1_agree": 1.0,
+    "last_position_top1_agree": true
+   },
+   "chain_vs_alone": {
+    "max_abs_logit_diff": 19.751953125,
+    "mean_kl": 1.5066473677698693,
+    "top1_agree": 0.6122449040412903,
+    "last_position_top1_agree": true
+   }
+  },
+  {
+   "tokens": [
+    130,
+    179,
+    164,
+    164
+   ],
+   "cached": 637,
+   "cache_slots": 96,
+   "chain_vs_concat": {
+    "max_abs_logit_diff": 11.96875,
+    "mean_kl": 0.000635076344865556,
+    "top1_agree": 0.9878048300743103,
+    "last_position_top1_agree": true
+   },
+   "chain_vs_alone": {
+    "max_abs_logit_diff": 19.751953125,
+    "mean_kl": 1.4026780743253051,
+    "top1_agree": 0.6524389982223511,
+    "last_position_top1_agree": true
+   }
+  }
+ ]
+}
